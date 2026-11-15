@@ -6,7 +6,9 @@ my ponies are simple and boring. if you got a problem with that ill just hide yo
 
 i may ignore whispers sorry.
 
-i dont do ships. partner & close friends only. platonic is ok. (quackbur/dreamnotfound shippers iwc.)
+i dont do ships. partner & close friends only. platonic is ok.
+
+any ships involving c!wilbur is a big no unless partner.
 
 c+h allowed if stated otherwise. 
 
